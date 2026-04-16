@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="./project.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <h1>My Daily Tasks</h1>
+        
+        <form id="taskForm">
+            <input type="text" name="tugas" id="taskInput" placeholder="Apa rencana hari ini?" required>
+            
+            <select name="kategori">
+                <option value="Sekolah">Sekolah</option>
+                <option value="Hobi">Hobi</option>
+            </select>
+            
+            <button type="submit">Tambah Tugas</button>
+        </form>
+        
+        <div id="statusMessage"></div>
+    </div>
+
+    <script src="./proyek.js"></script>
+</body>
+</html>
